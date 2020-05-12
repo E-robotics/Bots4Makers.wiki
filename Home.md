@@ -15,5 +15,3 @@ The unprecedented sophistication of technology and the integration of artificial
 
 In this scenario, there is an excellent opportunity to invest in the training of adults for new job opportunities that will require knowledge about programming and robotics, and that allow their adaptation to a complex and ever-changing world.
 Yet, in a world where the Internet is increasingly accessible and mobile, accessing, sharing and producing digital content have become routine activities. That is why citizens must have skills that enable them to use technologies that can bring new opportunities to their lives and, on the other hand, be prepared for increasingly complex living and working environments that focus on proficiency in learning and innovation skills that include critical thinking and problem solving, creativity and innovation, communication and collaboration (Schwab, 2016).
-
-This partnership will design and develop an e-Learning course collaboratively on Mobile Robotics for adult learners, promoting the technical skills of trainers and learners and enabling them to develop new skills such as computational thinking and problem-solving.
