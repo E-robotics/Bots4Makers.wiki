@@ -3,37 +3,41 @@
 This is a detailed list of all the parts and electronic componentes present in Bots4Makers Smart Car Kit
 
 ## Electronic Components and parts
-Arduino Nano Clone with USB cable	1
-Geared DC Motor	2
-IR Sensor	4
-L298N DC Motor Driver Module Dual H Bridge	1
-LED RGB	1
-9volt Battery Holder Clip	1
-Mini ON-OFF Switch	1
-Mini Breadboard 1
+   1x Arduino Nano  
+   2x Geared DC Motor
+   1x 3-channel infrared tracking module 
+   1x L298N DC Motor Driver Module Dual H Bridge
+   1x RGB LED module  
+   1x 9v Battery Holder Clip
+   1x Mini ON-OFF Switch
+   1x Mini Breadboard  
+   1x USB cable  
 
 ### Jumper cables
-     10 cm M-F	7
-     10 cm F-F	10
-     20 cm F-F	6
-     20 cm M-F	2
+
+   7x &nbsp;&nbsp;10 cm M-F  
+   10x 10 cm F-F  
+   6x &nbsp;&nbsp;20 cm F-F  
+   2x &nbsp;&nbsp;20 cm M-F  
 
 ## Plastic and metalic parts
 
-Caster Ball	1
- Wheels	2
-Spacer M3*10mm	2
-Spacer M3*30mm	4
-Spacer M3*20mm	2
-
-TT DC Geared Motor Bracket Holder (with screws)	2
-Acrylic Platform 3mm (2 parts)	1
-
-O-Ring	2
+   1x Caster Ball  
+   2x Plastic Wheels  
+   4x Spacer M3*10mm  
+   4x Spacer M3*30mm  
+   2x Motor Bracket Holder (with screws)  
+   2x Acrylic Platform 3mm  
+   2x O-Ring  
 
 ## Screws
-M3 6mm Screws	4
-M3 10mm Screws	10
-M3 30mm Screws	2
-M3 Hex Screw Nut	8
-PZD Screw 2.5x12mm	2
+
+   4x &nbsp;&nbsp;M3 6mm Screws  
+   10x M3 10mm Screws  
+   2x &nbsp;&nbsp;M3 30mm Screws  
+   8x &nbsp;&nbsp;M3 Hex Screw Nut  
+   2x &nbsp;&nbsp;PZD Screw 2.5x12mm  
+
+## Required parts
+
+   9v battery 1x
