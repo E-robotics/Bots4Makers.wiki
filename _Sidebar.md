@@ -1,7 +1,7 @@
 1. [Home](https://github.com/E-robotics/Bots4Makers/wiki)
-2. [Standard Component List] (https://github.com/E-robotics/Bots4Makers/wiki/Standard-Component-List)
-3. [Assembly instructions] (https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions)
-4. [Arduino & mBlock] (https://github.com/E-robotics/Bots4Makers/wiki/Arduino-&-mBlock)
+2. [Standard Component List](https://github.com/E-robotics/Bots4Makers/wiki/Standard-Component-List)
+3. [Assembly instructions](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions)
+4. [Arduino & mBlock](https://github.com/E-robotics/Bots4Makers/wiki/Arduino-&-mBlock)
 5. Programming
    5.1 Project 0: Tune motors
    5.2 Project 1: Simple sequence movements
