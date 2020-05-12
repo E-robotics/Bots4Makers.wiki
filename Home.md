@@ -4,7 +4,7 @@ The main page for the _E-Learning course on Mobile Robotics for Adult Education:
 
 ## Bots4Makers Autonomous Car
 
-<img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/robot.png" width="250">
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/robot.png" width="250"></div>
 
 ## Introduction
 
