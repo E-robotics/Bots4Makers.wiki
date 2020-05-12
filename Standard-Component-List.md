@@ -4,12 +4,12 @@ This is a detailed list of all the parts and electronic componentes present in B
 
 ## Electronic Components and parts
    1x Arduino Nano  
-   2x Geared DC Motor
+   2x Geared DC Motor  
    1x 3-channel infrared tracking module 
-   1x L298N DC Motor Driver Module Dual H Bridge
+   1x L298N DC Motor Driver Module Dual H Bridge  
    1x RGB LED module  
-   1x 9v Battery Holder Clip
-   1x Mini ON-OFF Switch
+   1x 9v Battery Holder Clip  
+   1x Mini ON-OFF Switch  
    1x Mini Breadboard  
    1x USB cable  
 
