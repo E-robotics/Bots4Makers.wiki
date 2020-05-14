@@ -3,7 +3,7 @@
 3. [Assembly instructions](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions)  
 4. [Arduino & mBlock](https://github.com/E-robotics/Bots4Makers/wiki/Arduino-&-mBlock)  
 5. Programming  
-   5.1 Project 0: Robot Check-Up  
+   5.1 Project 0: Check-Up  
    5.2 Project 1: Tune motors  
    5.3 Project 2: Simple sequence movements  
    5.4 Project 3: Working with an RGB LED  
