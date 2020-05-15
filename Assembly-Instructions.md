@@ -1,4 +1,3 @@
-# Assembly Instructions  
 ## Part I
 
 
