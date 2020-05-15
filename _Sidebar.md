@@ -3,9 +3,9 @@
 3. Assembly instructions  
    3.1 [Part I](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-I))   
    3.2 [Part II](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-II))  
-   3.3 Part III  
-   3.4 Part IV  
-   3.5 Part V  
+   3.3 [Part III](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-III)) 
+   3.4 [Part IV](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-IV)) 
+   3.5 [Part V](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-V)) 
 4. Checking connections  
 5. [Arduino & mBlock](https://github.com/E-robotics/Bots4Makers/wiki/Arduino-&-mBlock)  
 6. Programming  
