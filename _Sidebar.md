@@ -1,8 +1,11 @@
 1. [Home](https://github.com/E-robotics/Bots4Makers/wiki)  
 2. [Standard Component List](https://github.com/E-robotics/Bots4Makers/wiki/Standard-Component-List)  
 3. Assembly instructions  
-   3.1 [Class 1](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions)   
-   3.2 Class 2  
+   3.1 [Part I](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions)   
+   3.2 Part II  
+   3.3 Part III  
+   3.4 Part IV  
+   3.5 Part V  
 4. Checking connections  
 5. [Arduino & mBlock](https://github.com/E-robotics/Bots4Makers/wiki/Arduino-&-mBlock)  
 6. Programming  
