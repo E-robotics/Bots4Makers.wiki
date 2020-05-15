@@ -1,6 +1,6 @@
 # Standard Component List
 
-This is a detailed list of all the parts and electronic componentes present in Bots4Makers Smart Car Kit
+This is a detailed list of all the parts and electronic components present in Bots4Makers Autonomous Car kit
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/001_1.jpg" width="800"></div>
 
