@@ -1,4 +1,4 @@
-## Part VI - Preparing the Sensors
+## Part V - Preparing the Sensors
 
 
 
