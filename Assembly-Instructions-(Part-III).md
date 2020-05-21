@@ -4,6 +4,8 @@
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/080.jpg" width="750"></div>
 
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/081.png)](https://youtu.be/5t0PSzuMuLE "")
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/082.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/083.jpg" width="750"></div>
