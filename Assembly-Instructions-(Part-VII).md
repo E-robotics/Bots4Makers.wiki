@@ -1,1 +1,7 @@
-Editing Assembly Instructions (Part V)
+## Part VII - Final connections
+
+
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/177.jpg" width="750"></div>
+
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/178.png)](https://youtu.be/gtWZOLYWbKA "")
