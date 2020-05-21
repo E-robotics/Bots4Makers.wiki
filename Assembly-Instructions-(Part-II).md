@@ -1,4 +1,4 @@
-## Part II
+## Part II - Top Platform, Motor Controler and Arduino
 
 
 
@@ -10,7 +10,7 @@
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/051.jpg" width="700"></div>
 
-[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/052.png)](https://youtu.be/EftUuIbFMSI "")
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/052.png)](https://youtu.be/3hO--DKxt4E "")
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/053.jpg" width="700"></div>
 
@@ -22,7 +22,7 @@
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/058.jpg" width="700"></div>
 
-[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/059.png)](https://youtu.be/EftUuIbFMSI "")
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/059.png)](https://youtu.be/YdyS0YpKbyA "")
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/060.jpg" width="700"></div>
 
@@ -50,7 +50,7 @@
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/072.jpg" width="700"></div>
 
-[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/073_1.png)](https://youtu.be/EftUuIbFMSI "")
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/073_1.png)](https://youtu.be/yYneZNE2Kqg "")
 
 
 
