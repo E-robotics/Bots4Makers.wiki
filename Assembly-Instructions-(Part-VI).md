@@ -1,4 +1,4 @@
-## Part III - Joining the platforms
+## Part VI - Joining the platforms
 
 
 
