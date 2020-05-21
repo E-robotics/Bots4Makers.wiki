@@ -1,4 +1,4 @@
-## Part I - Motors, Wheels and bottom Platform
+## Part I - Bottom Platform, Motors and Wheels
 
 
 
