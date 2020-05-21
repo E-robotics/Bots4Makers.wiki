@@ -1,6 +1,6 @@
 1. [Home](https://github.com/E-robotics/Bots4Makers/wiki)  
 2. [Standard Component List](https://github.com/E-robotics/Bots4Makers/wiki/Standard-Component-List)  
-3. Assembly instructions  
+3. [Assembly instructions](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-instructions)  
    3.1 [Part I](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-I))   
    3.2 [Part II](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-II))  
    3.3 [Part III](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-III))  
