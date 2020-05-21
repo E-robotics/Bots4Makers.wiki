@@ -1,4 +1,4 @@
-## Part I
+## Part I - Motors, Wheels and bottom Platform
 
 
 
@@ -13,3 +13,67 @@
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/012.jpg" width="700"></div>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/013.png)](https://youtu.be/EftUuIbFMSI "")
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/014.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/015.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/018.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/019.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/020.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/021.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/022.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/023.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/024.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/025.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/026.jpg" width="700"></div>
+
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/027.png)](https://youtu.be/EftUuIbFMSI "")
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/028.jpg" width="700"></div>
+
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/029.png)](https://youtu.be/EftUuIbFMSI "")
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/030.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/031.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/032.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/033.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/034.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/035.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/036.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/037.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/038.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/039.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/040.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/041.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/042.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/043.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/044.jpg" width="700"></div>
+
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/045.png)](https://youtu.be/EftUuIbFMSI "")
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/046.jpg" width="700"></div>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/047.jpg" width="700"></div>
