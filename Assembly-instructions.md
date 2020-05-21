@@ -1,8 +1,11 @@
-Assembly instructions
+## Assembly instructions
 
+From this...  
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/001.jpg" width="750"></div>
 
+To this...  
 
-
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/204.jpg" width="750"></div>
 
 Part I - Bottom Platform, Motors and Wheels
 Part II - Top Platform, Motor Controler and Arduino
