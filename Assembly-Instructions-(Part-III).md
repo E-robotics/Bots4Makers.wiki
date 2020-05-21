@@ -1,4 +1,4 @@
-## Part II - Current wiring the robot
+## Part III - Current wiring the robot
 
 
 
