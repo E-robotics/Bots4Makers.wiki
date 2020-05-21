@@ -36,11 +36,11 @@
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/026.jpg" width="700"></div>
 
-[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/027.png)](https://youtu.be/EftUuIbFMSI "")
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/027.png)](https://youtu.be/y2yXAf0bHeg "")
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/028.jpg" width="700"></div>
 
-[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/029.png)](https://youtu.be/EftUuIbFMSI "")
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/029.png)](https://youtu.be/1xVWuOA_Wd0 "")
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/030.jpg" width="700"></div>
 
@@ -72,7 +72,7 @@
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/044.jpg" width="700"></div>
 
-[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/045.png)](https://youtu.be/EftUuIbFMSI "")
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/045.png)](https://youtu.be/YFp8LA7uuoQ "")
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/046.jpg" width="700"></div>
 
