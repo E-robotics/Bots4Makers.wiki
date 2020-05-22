@@ -34,7 +34,7 @@ This is a detailed list of all the parts and electronic components present in Bo
 
 ## Screws
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/001_3.jpg" width="800"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/001_3.png" width="800"></div>
 
    4x &nbsp;&nbsp;M3 6mm Screws  
    10x M3 10mm Screws  
