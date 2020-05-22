@@ -15,7 +15,10 @@
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/013.png)](https://youtu.be/EftUuIbFMSI "")
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/014.jpg" width="750"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/014.jpg" width="750"></div>  
+
+Now you need to repeat the same procedure in the second motor.
+Be shure to keep the small screws in their bags as you will need them later.  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/015.jpg" width="750"></div>
 
