@@ -27,6 +27,8 @@
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/021.jpg" width="750"></div>
 
+Be sure to place the breadboard on the side that DOES NOT HAVE the red ribbon!
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/022.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/023.jpg" width="750"></div>
