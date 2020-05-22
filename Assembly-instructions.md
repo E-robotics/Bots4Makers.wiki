@@ -6,6 +6,8 @@ To this...
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/204.jpg" width="500"></div>
 
+To make this task easier, we divided the assembly instructions into 7 sections:  
+
    Part I - Bottom Platform, Motors and Wheels  
    Part II - Top Platform, Motor Controler and Arduino  
    Part III - Current wiring the robot  
