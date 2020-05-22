@@ -1,6 +1,7 @@
 ## Part I - Bottom Platform, Motors and Wheels
 
 
+### Preparing the motors
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/008.jpg" width="750"></div>
 
