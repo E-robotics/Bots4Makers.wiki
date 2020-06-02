@@ -6,7 +6,7 @@
 The first thing to assemble in the robot is the motors.  
 You need to get:  
    * 1x DC motor
-   * 1x DC Motor Holder
+   * 1x Motor Bracket Holder (with screws)
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/009.jpg" width="750"></div>
 <br />
@@ -53,9 +53,15 @@ You will need:
 <br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/018.jpg" width="750"></div>
 
+<br />
+If your platform came with the white protective plastic, peel it off to make it transparent.  
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/019.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/020.jpg" width="750"></div>
+
+<br />
+Grab the breadboard and take the protective paper so that you can glue it to the platform.  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/021.jpg" width="750"></div>
 
