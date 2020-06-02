@@ -3,22 +3,32 @@
 
 ### Preparing the motors
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/008.jpg" width="750"></div>
+The first thing to assemble in the robot is the motors.  
+You need to get one DC motor and one DC Motor Holder bag.
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/009.jpg" width="750"></div>
+<br />
+
+You will use the two larger screws and the screw nuts to attach the holder to the motor.  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/010.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/011.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/012.jpg" width="750"></div>
+
+<br />
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/013.png)](https://youtu.be/EftUuIbFMSI "")
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/014.jpg" width="750"></div>  
 
-Now you need to repeat the same procedure in the second motor.
-Be shure to keep the small screws in their bags as you will need them later.  
+<br />
+Now you need to repeat the same procedure with the second DC motor.
+Be sure to keep the small screws in their bags as you will need them later.  
+<br />
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/015.jpg" width="750"></div>
 
