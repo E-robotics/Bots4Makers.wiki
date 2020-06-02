@@ -4,7 +4,9 @@
 ### Preparing the motors
 
 The first thing to assemble in the robot is the motors.  
-You need to get one DC motor and one DC Motor Holder bag.
+You need to get:  
+   * 1x DC motor
+   * 1x DC Motor Holder
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/009.jpg" width="750"></div>
 <br />
