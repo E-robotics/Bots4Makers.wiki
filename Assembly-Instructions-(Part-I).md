@@ -104,35 +104,55 @@ Repeat the same procedure so that you get the 2 spacers attached to the platform
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/028.jpg" width="750"></div>
 
-<br />
+<P>
+Placing the Caster Ball is a very simple process. Just make sure you put the flat washers in the right place.  
+<P>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/029.png)](https://youtu.be/1xVWuOA_Wd0 "")
 
-<br />
+<P>
+Don't forget to repeat the process with the second 6mm screw...  
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/030.jpg" width="750"></div>
 
-<br />
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/031.jpg" width="750"></div>
+### YOU'VE REACHED THE SECOND CHECKPOINT.  
+Don't forget to watch carefully to check for any errors in your assembly.
+<P>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/031.jpg" width="750"></div>  
 
-<br />
+For the next steps you will need the following parts:  
+   * 2x Spacer M3 30mm 
+   * 2x M3 10mm Screws  
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/032.jpg" width="750"></div>
-
-<br />
+<P>
+Place one of the 10mm screw in the hole in the platform...  
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/033.jpg" width="750"></div>
 
-<br />
+<P>
+... and attach the 30mm spacer to it.  
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/034.jpg" width="750"></div>
-
-<br />
+<P>
+Repeat the same procedure on the other side of the platform...   
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/035.jpg" width="750"></div>
-
-<br />
+<P>
+... and make sure the screws are tight. 
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/036.jpg" width="750"></div>
 
-<br />
+### Welcome to the THIRD CHECKPOINT.  
+It's very important that all parts are fitted in the platform in the correct place so compare your assembly with the one in the picture and correct anything if necessary.  
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/037.jpg" width="750"></div>
 
-<br />
+<P>
+Now it's time to attach the two motors to the platform.  
+To do it, you will need the pre-assembled motors and the small screws that you saved from a previous step.  
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/038.jpg" width="750"></div>
 
 <br />
