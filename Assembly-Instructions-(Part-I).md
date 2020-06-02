@@ -26,12 +26,29 @@ You will use the two larger screws and the screw nuts to attach the holder to th
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/014.jpg" width="750"></div>  
 
 <br />
-Now you need to repeat the same procedure with the second DC motor.
+Now you need to repeat the same procedure with the second DC motor.  
 Be sure to keep the small screws in their bags as you will need them later.  
 <br />
 
+### YOU'VE REACHED YOUR FIRST CHECKPOINT.  
+
+Place the two motors in the same position as they are in the picture and check if the holes in the motor holders are turned UP.  
+This is very important in the next steps.  
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/015.jpg" width="750"></div>
 
+
+Now that you prepared the two motors, you need to prepare the bottom platform.  
+Grab the components, depicted in the following image.  
+You will need:  
+   * 1x Bottom platform  
+   * 1x Breadboard  
+   * 2x Spacer M310mm  
+   * 4x M3 6mm Screws  
+   * 1x Caster Ball  
+   * 4x M3 Flat washer  
+
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/018.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/019.jpg" width="750"></div>
