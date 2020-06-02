@@ -36,7 +36,7 @@ Be sure to keep the small screws in their bags as you will need them later.
 
 Place the two motors in the same position as they are in the picture and check if the holes in the motor holders are turned UP.  
 This is very important in the next steps.  
-<br />
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/015.jpg" width="750"></div>
 
 
@@ -55,8 +55,8 @@ You will need:
 
 <br />
 If your platform came with the white protective plastic, peel it off to make it transparent.  
+<P>
 
-<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/019.jpg" width="750"></div>
 
 <br />
@@ -69,29 +69,43 @@ Grab the breadboard and take the protective paper so that you can glue it to the
 
 <br />
 Be sure to place the breadboard on the side that DOES NOT HAVE the red ribbon!  
-<br />
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/022.jpg" width="750"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/022.jpg" width="750"></div>  
 
-<br />
+<P>
+The next step is to place the Caster Ball...  
+To do this, grab the 6mm M3 screw and place it on the platform...  
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/023.jpg" width="750"></div>
 
-<br />
+Then, on the other side of the platform, place the Flat Washer...  
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/024.jpg" width="750"></div>
 
 <br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/025.jpg" width="750"></div>
 
-<br />
+<P>
+... and then attach the 1mm Spacer to it...  
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/026.jpg" width="750"></div>
 
 <br />
+
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/027.png)](https://youtu.be/y2yXAf0bHeg "")
 
-<br />
+<P>
+Repeat the same procedure so that you get the 2 spacers attached to the platform.  
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/028.jpg" width="750"></div>
 
 <br />
+
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/029.png)](https://youtu.be/1xVWuOA_Wd0 "")
 
 <br />
