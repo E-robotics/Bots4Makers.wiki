@@ -16,3 +16,4 @@ To make this task easier, we divided the assembly instructions into 7 sections:
    Part &nbsp;VI - Joining the platforms  
    Part VII - Final connections
 
+Along the guided steps, you will have some CHECKPOINT pictures. These checkpoints are very important steps in the process as the correct observation and checking may prevent future problems in the assembly.
