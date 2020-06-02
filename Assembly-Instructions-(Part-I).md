@@ -56,53 +56,75 @@ You will need:
 <br />
 If your platform came with the white protective plastic, peel it off to make it transparent.  
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/019.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/020.jpg" width="750"></div>
 
 <br />
 Grab the breadboard and take the protective paper so that you can glue it to the platform.  
-
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/021.jpg" width="750"></div>
 
-Be sure to place the breadboard on the side that DOES NOT HAVE the red ribbon!
+<br />
+Be sure to place the breadboard on the side that DOES NOT HAVE the red ribbon!  
+<br />
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/022.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/023.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/024.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/025.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/026.jpg" width="750"></div>
 
+<br />
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/027.png)](https://youtu.be/y2yXAf0bHeg "")
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/028.jpg" width="750"></div>
 
+<br />
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/029.png)](https://youtu.be/1xVWuOA_Wd0 "")
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/030.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/031.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/032.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/033.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/034.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/035.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/036.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/037.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/038.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/039.jpg" width="750"></div>
 
+<br />
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/040.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/041.jpg" width="750"></div>
