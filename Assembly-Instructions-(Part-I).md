@@ -149,28 +149,52 @@ It's very important that all parts are fitted in the platform in the correct pla
 <P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/037.jpg" width="750"></div>
 
-<P>
+
 Now it's time to attach the two motors to the platform.  
 To do it, you will need the pre-assembled motors and the small screws that you saved from a previous step.  
 <P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/038.jpg" width="750"></div>
 
-<br />
+Place one motor UNDER the platform, in the position showed in the next picture...  
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/039.jpg" width="750"></div>
 
-<br />
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/040.jpg" width="750"></div>
-
+... and attach it with the screws. Be sure they are well tight.  
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/041.jpg" width="750"></div>
 
+Repeat the same procedure to the other motor.  
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/042.jpg" width="750"></div>
 
+To successfully complete this step of the assembly, make sure the motors were attached in the platform as depicted in this CHECKPOINT.  
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/043.jpg" width="750"></div>
+<P>
+
+It's now time to assemble the wheels and tyres of the robot.  
+You will need:  
+   * 2x Plastic Wheels  
+   * 2x O-Ring  
+   * 2x PZD Screw 2.5x12mm  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/044.jpg" width="750"></div>
+<P>
+
+Check the following video to know how to assemble the robot wheels.  
+<P>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/045.png)](https://youtu.be/YFp8LA7uuoQ "")
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/046.jpg" width="750"></div>
+<P>
+
+To finish this first part, let's arrange the wires...  
+Make sure the wires that come out of the motors pass through the holes in the platform as in the next Checkpoint.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/047.jpg" width="750"></div>
+
+<P>
+
+## Congratulations!! You completed the first phase of this project.
