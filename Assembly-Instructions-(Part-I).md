@@ -199,6 +199,6 @@ Make sure the wires that come out of the motors pass through the holes in the pl
 
 ## Congratulations!! You completed the first phase of this project.
 
-<P>
 
-[![](To the next step...)](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-II) "")
+
+[To the next step...](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-II))
