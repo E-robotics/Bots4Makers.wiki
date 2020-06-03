@@ -30,6 +30,8 @@ The red tape must be faced up.
 
 
 ### YOU'VE REACHED A CHECKPOINT.  
+With your platform in the same position as the one in the image, make sure the red tape and the screws are facing up.  
+It's also important not to tight the screws too much so that you can adjust their position in the next step.  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/053.jpg" width="750"></div>
 
