@@ -97,22 +97,53 @@ Repeat the process on the left side of the platform ...
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/064.jpg" width="750"></div>
+<P>
+
+You now have to remove two jumpers that are placed in the Motor Controler, as we will need to use those pins later.  
+By hand or with the help of a small screwdriver, gently remove the shown jumper.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/065.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/066.jpg" width="750"></div>
+<P>
+
+Do the same to the jumper on the other side.  
+**Be sure to remove only these two jumpers.**
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/067.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/068.jpg" width="750"></div>
+<P>
+
+At the end of this procedure, the controller should look like the following:  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/069.jpg" width="750"></div>
 
+### Placing the Arduino Nano  
+The last step in this part of the Assembly is to place the Arduino Nano microprocessor in the platform.  
+It's a very simple procedure but you have to make sure it sits in the right position.  
+<P>
+
+To do so, you will need to get the Arduino Nano...
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/070.jpg" width="750"></div>
+<P>
+
+Remove the red tape... 
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/071.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/072.jpg" width="750"></div>
+<P>
+
+... and place the Arduino Nano.  
+Make sure that, when you place it, the mini-USB conector must be on the left side of the platform, just like in the following video.  
+<P>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/073_1.png)](https://youtu.be/yYneZNE2Kqg "")
 
