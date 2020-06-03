@@ -123,7 +123,7 @@ At the end of this procedure, the controller should look like the following:
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/069.jpg" width="750"></div>
 
 ### Placing the Arduino Nano  
-The last step in this part of the Assembly is to place the Arduino Nano microprocessor in the platform.  
+The last step of this part of the assembly is to place the Arduino Nano microprocessor in the platform.  
 It's a very simple procedure but you have to make sure it sits in the right position.  
 <P>
 
