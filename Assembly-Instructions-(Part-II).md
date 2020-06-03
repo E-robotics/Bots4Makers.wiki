@@ -52,5 +52,11 @@
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/073_1.png)](https://youtu.be/yYneZNE2Kqg "")
 
+<P>
 
+## Congratulations!! You've just completed the second phase of this project.
+
+
+
+|  [Go to part I...](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-I))   |  [Go to part III...](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-III))  |
 
