@@ -1,16 +1,35 @@
 ## Part II - Top Platform, Motor Controler and Arduino
 
+### Placing the Motor Controler
 
+The next step involves preparing the Top Platform and placing the Motor Controler.  
+To do it, you will need:  
+   * 1x Top Platform  
+   * 1x L298N DC Motor Driver Module Dual H Bridge  
+   * 4x M3 10mm Screws  
+   * 8x M3 Hex Screw Nut  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/048.jpg" width="750"></div>
+<P>
+
+If your platform came with the white protective plastic, peel it off to make it transparent.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/049.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/050.jpg" width="750"></div>
 
+<P>
+
+The red tape must be faced up.  
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/051.jpg" width="750"></div>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/052.png)](https://youtu.be/3hO--DKxt4E "")
+
+
+### YOU'VE REACHED A CHECKPOINT.  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/053.jpg" width="750"></div>
 
