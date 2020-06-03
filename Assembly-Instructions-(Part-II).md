@@ -21,13 +21,18 @@ If your platform came with the white protective plastic, peel it off to make it 
 
 <P>
 
-The red tape must be faced up.  
+Grab a screw and insert it in the platform as in the next picture...  
+Don't forget to check that **the red tape is faced up**. This is very important.  
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/051.jpg" width="750"></div>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/052.png)](https://youtu.be/3hO--DKxt4E "")
 
+<P>
+
+Now, you need to repeat this step with the three remaining screws...
+<P>
 
 ### YOU'VE REACHED A CHECKPOINT.  
 With your platform in the same position as the one in the image, make sure the red tape and the screws are facing up.  
@@ -35,19 +40,49 @@ It's also important not to tight the screws too much so that you can adjust thei
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/053.jpg" width="750"></div>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/054.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/055.jpg" width="750"></div>
+The next step is to attach the Motor Controler to the platform.  
+Just grab the controler, place it on the top of the screws and adjust so that it fits in it's place.  
+<P>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/054.jpg" width="750"></div>
+<P>
+
+Don't forget to fasten it with the remaining four Hex Screw Nuts  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/056.jpg" width="750"></div>
+<P>
+
+With the previous steps concluded, your Motor Controler should be tightened on the platform as follows:  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/058.jpg" width="750"></div>
+<P>
+
+We can now fully tighten the screws...  
+<P>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/059.png)](https://youtu.be/YdyS0YpKbyA "")
+<P>
+
+For the next steps you will need the following parts:  
+   * 2x M3 10mm Screws  
+   * 2x Spacer M3 30mm  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/060.jpg" width="750"></div>
+<P>
+
+Now.. grab the platform a one of the screws and place it in the rightmost hole.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/061.jpg" width="750"></div>
+<P>
+
+Then, attach the spacer to the other side.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/062.jpg" width="750"></div>
 
