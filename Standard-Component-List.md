@@ -26,8 +26,8 @@ This is a detailed list of all the parts and electronic components present in Bo
 
    1x Caster Ball  
    2x Plastic Wheels  
-   4x Spacer M3*10mm  
-   4x Spacer M3*30mm  
+   4x Spacer M3 10mm  
+   4x Spacer M3 30mm  
    2x Motor Bracket Holder (with screws)  
    2x Acrylic Platform 3mm  
    2x O-Ring  
