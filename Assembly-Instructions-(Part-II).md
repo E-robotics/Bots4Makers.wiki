@@ -58,5 +58,5 @@
 
 
 
-|  [Go to part I...](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-I))   |  [Go to part III...](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-III))  |
+|  [  Go back to part I  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-I))   |  [  Go to part III  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-III))  |
 
