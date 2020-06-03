@@ -75,18 +75,26 @@ For the next steps you will need the following parts:
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/060.jpg" width="750"></div>
 <P>
 
-Now.. grab the platform a one of the screws and place it in the rightmost hole.  
+Now.. grab the platform and one of the screws and place it in the rightmost hole.  
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/061.jpg" width="750"></div>
 <P>
 
-Then, attach the spacer to the other side.
+Then, attach the spacer to the other side of the screw.
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/062.jpg" width="750"></div>
+<P>
+
+Repeat the process on the left side of the platform ...
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/063.jpg" width="750"></div>
+<P>
+
+... and don't forget to fully tighten the screws.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/064.jpg" width="750"></div>
 
