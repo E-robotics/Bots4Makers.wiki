@@ -141,7 +141,7 @@ Remove the red tape...
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/072.jpg" width="750"></div>
 <P>
 
-... and place the Arduino Nano.  
+... and stick the Arduino Nano to the acrylic adhesive tape.  
 Make sure that, when you place it, the mini-USB conector must be on the left side of the platform, just like in the following video.  
 <P>
 
