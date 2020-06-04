@@ -7,7 +7,7 @@ To do it, you will need the get Top Platform and the 9v Battery connector and sw
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/080.jpg" width="750"></div>
 <P>
 
-then, you need to place the 9v connector in the platform.  
+Then, you need to place the 9v connector and switch into the platform.  
 The procedure is explained in the following vídeo.
 <P>
 
@@ -15,7 +15,7 @@ The procedure is explained in the following vídeo.
 <P>
 
 ### YOU'VE REACHED A CHECKPOINT.  
-Verify that your switch is places in the platform in the same position as in the following picture.  
+Verify that your switch is placed in the platform in the same position as in the following picture.  
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/082.jpg" width="750"></div>
@@ -23,7 +23,7 @@ Verify that your switch is places in the platform in the same position as in the
 
 ### Wiring the Motor Controller  
 
-To prepare the motor controller for wiring, you can unscrew all connectors in the board.  
+To prepare the motor controller for wiring, you can begin by unscrewing all connectors in the board.  
 If you have any doubts on how to do it, check the following video.  
 <P>
 
