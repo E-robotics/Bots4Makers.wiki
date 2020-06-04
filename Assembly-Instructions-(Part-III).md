@@ -21,6 +21,8 @@ Verify that your switch is places in the platform in the same position as in the
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/082.jpg" width="750"></div>
 <P>
 
+### Wiring the Motor Controller  
+
 To prepare the motor controller for wiring, you can unscrew all connectors in the board.  
 If you have any doubts on how to do it, check the following video.  
 <P>
@@ -50,8 +52,20 @@ Now, repeat the process with the black cable that comes out of the battery conne
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/088.jpg" width="750"></div>
 <P>
-The black wire should 
+
+The black wire should be connected to the GND connector of the Motor Controller.  
+In this case, you SHOULD NOT TIGHTEN the screw... you will do it later...
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/089.jpg" width="750"></div>
+<P>
+
+### Wiring the Arduino Nano
+
+The next step involves suplying current to the Arduino.  
+in this step you will you will need:  
+   * 2x  XXXXXXXXXXXXXXXXXXX  
+<P>  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/090.jpg" width="750"></div>
 
