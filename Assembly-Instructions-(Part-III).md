@@ -86,7 +86,7 @@ Now you can tighten the screws on the GND and 5V connectors.
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/093.jpg" width="750"></div>
 <P>
 
-In this last step, you will connect the jumper cables to the arduino to power it.  
+In this step, you will connect the jumper cables to the arduino to power it.  
 You need to this according to the following table:  
 
 | Motor Controler connector  | Arduino Pin |
