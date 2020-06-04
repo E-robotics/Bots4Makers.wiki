@@ -30,7 +30,7 @@ If you have any doubts on how to do it, check the following video.
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/083.png)](https://youtu.be/FspXaROwsYI "")
 <P>
 
-Now grab the wire that is soldered to the switch and insert it through the rectangular hole in the platform.  
+Now grab the **RED wire** that is soldered to the switch and insert it through the rectangular hole in the platform.  
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/084.jpg" width="750"></div>
@@ -47,7 +47,7 @@ Don't forget to tighten the screw of the connector.
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/087.jpg" width="750"></div>
 <P>
 
-Now, repeat the process with the black cable that comes out of the battery connector.
+Now, repeat the process with the **BLACK WIRE** that comes out of the battery connector.
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/088.jpg" width="750"></div>
@@ -63,19 +63,38 @@ In this case, you SHOULD NOT TIGHTEN the screw... you will do it later...
 ### Wiring the Arduino Nano
 
 The next step involves suplying current to the Arduino.  
-in this step you will you will need:  
-   * 2x  XXXXXXXXXXXXXXXXXXX  
+In this step you will you will need:  
+   * 2x  10 cm M-F jumper cable 
 <P>  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/090.jpg" width="750"></div>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/091.jpg" width="750"></div>
+<P>
+
+You need to **connect the pin part of the jumper cables** to the Motor Controler.  
+Place one of the cables to the GND connector and the other to the 5V connector.  
+Remember that on the GND connector you already have the black cable that you connected earlier.  
+**Be sure that the two cables fit inside the GND connector.**  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/092.jpg" width="750"></div>
+<P>
+
+Now you can tighten the screws on the GND and 5V connectors.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/093.jpg" width="750"></div>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/094.jpg" width="750"></div>
+In this last step, you will connect the jumper cables to the arduino to power it.  
+You need to this according to the following table:  
+
+| Motor Controler connector  | Arduino Pin |
+| -------------------------- | ----------- |
+|  5V  | VIN  |
+| GND  | GND  |
+<P>
+
+If you located and connected the jumper cables correctly, you should end up with an assembly like the one in the next Checkpoint.  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/095.jpg" width="750"></div>
 <P>
