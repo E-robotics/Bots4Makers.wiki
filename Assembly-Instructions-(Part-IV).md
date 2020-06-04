@@ -73,3 +73,12 @@
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/139.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/140.jpg" width="750"></div>
+<P>
+
+## Congratulations!! You've just completed another phase of this project.
+
+
+
+|  [  Go back to part III  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-III))   |  [  Go to part IV  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-V))  |
+
+
