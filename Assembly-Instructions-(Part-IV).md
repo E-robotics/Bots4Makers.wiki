@@ -141,16 +141,22 @@ Now, place the LED in the top platform...
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/120.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/130.jpg" width="750"></div>
-
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/131.jpg" width="750"></div>
-
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/132.jpg" width="750"></div>
+To connect the RGB LED to the arduino, you need to grab the three jumper cables that are connected to the R, G and B pin on the LED.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/133.jpg" width="750"></div>
+<P>
+
+Pass them through the rectangular hole in the platform...
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/134.jpg" width="750"></div>
+<P>
+
+... and connect them to the Arduino.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/135.jpg" width="750"></div>
 
