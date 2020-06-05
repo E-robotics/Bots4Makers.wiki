@@ -180,7 +180,7 @@ Pass them through the rectangular hole in the platform...
 </TABLE>
 <P>
 
-If you want to visually verify the connections, you can always do it by checking the color of the cables on both ends and see if their positions match the following picture.
+If you want to visually verify the connections, you can always do it by checking the color of your cables on both ends and see if their **positions** match the following picture.
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/140.jpg" width="750"></div>
