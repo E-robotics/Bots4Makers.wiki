@@ -96,7 +96,18 @@ You should pass the jumper cables through the rectangular cable-pass hole in the
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/111.jpg" width="750"></div>
 
 ### Connecting the RGB LED
+<P>
 
+Your robot is equipped with an RGB LED module wich is basically a combination of 3 LEDs (Red, Green and Blue) in one package.  
+You can light the LED with almost any color by mixing the three base colors, lighting each led with different intensities,  as our eyes will only see the resulting combination of colors.  
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/rgb.png" width="200"></div>
+<P>
+
+To connect it you will need:  
+   * 3x 10 cm F-F  
+   * 1x 10 cm M-F  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/112.jpg" width="750"></div>
 
@@ -105,6 +116,15 @@ You should pass the jumper cables through the rectangular cable-pass hole in the
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/114.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/115.jpg" width="750"></div>
+<P>
+
+| RGB LED Pin | Arduino Pin |
+| ----------- | ----------- |
+| R | D11 |
+| G | D10 |
+| B | D9  |
+
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/116.jpg" width="750"></div>
 
