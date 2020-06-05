@@ -153,14 +153,11 @@ Pass them through the rectangular hole in the platform...
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/134.jpg" width="750"></div>
-<P>
-
-... and connect them to the Arduino.  
-<P>
-
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/135.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/136.jpg" width="750"></div>
+<P>
+
+... and connect them to the Arduino, according to the following table:  
 <P>
 
 | RGB LED Pin | Arduino Pin |
@@ -171,11 +168,20 @@ Pass them through the rectangular hole in the platform...
 
 <P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/137.jpg" width="750"></div>
+<TABLE border="0">
+<TR>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/137.jpg" width="222"></div>
+</TD>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/138.jpg" width="222"></div>
+</TD>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/139.jpg" width="222"></div>
+</TD>
+</TR>
+</TABLE>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/138.jpg" width="750"></div>
-
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/139.jpg" width="750"></div>
+If you want to visually verify the connections, you can always do it by checking the color of the cables on both ends and see if their positions match the following picture.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/140.jpg" width="750"></div>
 <P>
