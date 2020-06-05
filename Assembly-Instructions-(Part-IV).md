@@ -116,15 +116,6 @@ To connect it you will need:
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/114.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/115.jpg" width="750"></div>
-<P>
-
-| RGB LED Pin | Arduino Pin |
-| ----------- | ----------- |
-| R | D11 |
-| G | D10 |
-| B | D9  |
-
-<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/116.jpg" width="750"></div>
 
@@ -149,6 +140,15 @@ To connect it you will need:
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/135.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/136.jpg" width="750"></div>
+<P>
+
+| RGB LED Pin | Arduino Pin |
+| ----------- | ----------- |
+| R | D11 |
+| G | D10 |
+| B | D9  |
+
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/137.jpg" width="750"></div>
 
