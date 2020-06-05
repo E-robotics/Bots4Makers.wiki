@@ -13,46 +13,85 @@ To connect it you will need:
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/096.jpg" width="750"></div>
+<P>
 
 The connection between the Motor Controller and the Arduino should be done according to the following table:  
 
 | Motor Controler Pin | Arduino Pin | Controls the... |
 | --------------------| ----------- | --------------- |
-| ENA  | VIN  |  Left Motor |
-| IN1  | GND  | 
-| IN2  | GND  | 
-| ENB  | GND  | Right Motor |
-| IN3  | GND  | 
-| IN4  | GND  | 
+| ENA  | D6 | Left Motor speed |
+| IN1  | A0 | Left Motor direction |
+| IN2  | A1 | Left Motor direction |
+| ENB  | D5 | Right Motor speed |
+| IN3  | A2 | Right Motor direction |
+| IN4  | A3 | Right Motor direction |
 <P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/097.jpg" width="750"></div>
-
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/098.jpg" width="750"></div>
+Start by connecting the six jumper cables to the L298N Motor controller.
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/099.jpg" width="750"></div>
+<P>
+
+Now, slightly detach the left and right cables, connected to the ENA and ENB pins on the motor controller.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/100.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/101.jpg" width="750"></div>
+Connect the **ENB** pin on the motor controller to the **D5** pin in the arduino.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/102.jpg" width="750"></div>
+<P>
+
+Then, connect the **ENA** pin on the motor controller to the **D6** pin on the arduino.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/103.jpg" width="750"></div>
+<P>
+
+Now, grab the remaining four jumper cables and connect each of them to the corresponding pin in the arduino.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/104.jpg" width="750"></div>
+<P>
+
+To make it easier, start with the **IN1 / A0** pins and all cables fit, in the same order, in the arduino.  
+Do not forget to refer to the table of cable connections.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/105.jpg" width="750"></div>
+<P>
+
+### YOU'VE REACHED A CHECKPOINT.  
+<P>
+
+If you havent done it, refer to the table of cable connections to check the six jumper cables you just connected.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/106.jpg" width="750"></div>
+<P>
+
+
+### Auxiliary power cables
+
+To prepare the power supply to the breadboard (placed under the robot), we will need to use  **2x 20 cm M-F jumper cables**.
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/107.jpg" width="750"></div>
+<P>
+
+We will use the regulated **5v pin** and a **GND pin** in the arduino so you should connect one of the cables to each of the pins.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/108.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/109.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/110.jpg" width="750"></div>
+<P>
+
+You should pass the jumper cables through the rectangular cable-pass hole in the top platform to save them for future use.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/111.jpg" width="750"></div>
 
