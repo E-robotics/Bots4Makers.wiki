@@ -8,6 +8,7 @@ This is a detailed list of all the parts and electronic components present in Bo
    1x Arduino Nano  
    2x Geared DC Motor  
    1x 3-channel infrared tracking module  
+   1x HC-SR04 Ultrasonic Sensor  
    1x L298N DC Motor Driver Module Dual H Bridge  
    1x RGB LED module  
    1x 9v Battery Holder Clip  
