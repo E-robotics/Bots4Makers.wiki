@@ -99,3 +99,7 @@ To successfully complete this step of the assembly, make sure your sensor if att
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/161.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/162.jpg" width="750"></div>
+
+
+
+| [Go back to part IV](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-IV))   |  [Go to part VI...](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-VI))  |
