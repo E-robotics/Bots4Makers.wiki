@@ -68,9 +68,9 @@ Grab the two jumper cables that are in the Vcc and GND pins...
 ... and pass them through the hole in the platform.
 
 <P>
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/153.jpg" width="750"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/153.jpg" width="250"></div>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/154.jpg" width="750"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/154.jpg" width="250"></div>
 <P>
 
 Now, connect the **GND jumper cable to the -** side of the breadboard and the **Vcc jumper cable to the +** side of the breadboard.  
