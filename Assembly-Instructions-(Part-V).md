@@ -1,42 +1,92 @@
 ## Part V - Preparing the Sensors
 <P>
 
-Sensors are electronic components that allow a robot or electronica system to understant the surrounding environment in parameters such as position, orientation, speed, acceleration, distance, temperature, luminance, etc.  
+Sensors are electronic components that allow a robot or electronic system to understant the surrounding environment in parameters such as position, orientation, speed, acceleration, distance, temperature, luminance, etc.  
 Your robot is equipped with two different sensors:  
   * HC-SR04 Ultrasonic Sensor
   * 3-channel infrared tracking module  
 <P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/142.jpg" width="750"></div>
+### The HC-SR04 Ultrasonic sensor  
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/144.jpg" width="750"></div>
+The HC-SR04 is a 4 pin module (Vcc, Trigger, Echo and Ground) and is a simple sensor that can be used in many a applications where you are required to measure distance or sensing objects.  
+The HC-SR04 provides 2cm - 400cm non-contact measurement function with a ranging accuracy that can reach 3mm. The module includes ultrasonic transmitters, receiver and control circuit. 
+
+**How does it work?**
+<P>
+
+The Ultrasonic transmitter transmits an ultrasonic wave that travels at the velocity of sound (340M/S) and when it gets interrupted by any material it gets reflected back toward the sensor. The reflected wave is "captured" by the Ultrasonic receiver module and a distance is calculated by using a simple _Distance = (Speed × Time)/2_ formula.  
+<P>
+
+To connect the HC-SR04 to your robot you will need:
+   * 1x HC-SR04 Ultrasonic Sensor
+   * 2x 10 cm M-F jumper cable
+   * 2x 20 cm F-F jumper cable
+
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/142.jpg" width="750"></div>
+<P>
+
+Grab the two 10 cm M-F jumper cable and place them in the Vcc and GND pins of the HC-SR04 Ultrasonic Sensor.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/145.jpg" width="750"></div>
+<P>
+
+You should now pick the two 20 cm F-F jumper cable and place them in the ECHO and TRIG pins of the HC-SR04.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/146.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/147.jpg" width="750"></div>
+The ultrasonic sensor will be placed in the bottom platform so you need to have it with you to continue...  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/148.jpg" width="750"></div>
+<P>
+
+You will need to remove the red tape from the platform... just the red tape, don't forget...
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/149.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/150.jpg" width="750"></div>
+And now, place the sensor in the silicon tape to attach it to the platform.  
+**Make sure that the sensor is in the exact position** as in the following picture. this will allow an easier access to the jumper cables for better handling.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/151.jpg" width="750"></div>
+<P>
+
+Let's connect the current cables...  
+Grab the two jumper cables that are in the Vcc and GND pins...  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/152.jpg" width="750"></div>
+<P>
 
+... and pass them through the hole in the platform.
+
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/153.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/154.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/155.jpg" width="750"></div>
+Now, connect the **GND jumper cable to the -** side of the breadboard and the **Vcc jumper cable to the +** side of the breadboard.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/156.jpg" width="750"></div>
+<P>
 
+To successfully complete this step of the assembly, make sure your sensor if attached to the platform and the jumper cables lie as depicted in this CHECKPOINT.  
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/157.jpg" width="750"></div>
+<P>
 
+### The 3-channel infrared tracking module  
+
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/158.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/159.jpg" width="750"></div>
