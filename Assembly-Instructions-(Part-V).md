@@ -15,7 +15,7 @@ The HC-SR04 provides 2cm - 400cm non-contact measurement function with a ranging
 **How does it work?**
 <P>
 
-The Ultrasonic transmitter transmits an ultrasonic wave that travels at the velocity of sound (340M/S) and when it gets interrupted by any material it gets reflected back toward the sensor. The reflected wave is "captured" by the Ultrasonic receiver module and a distance is calculated by using a simple _Distance = (Speed × Time)/2_ formula.  
+The Ultrasonic transmitter sends an ultrasonic wave that travels at the velocity of sound (340M/S) and when it gets interrupted by any material it gets reflected back toward the sensor. The reflected wave is "captured" by the Ultrasonic receiver module and a distance is calculated by using a simple _Distance = (Speed × Time)/2_ formula.  
 <P>
 
 To connect the HC-SR04 to your robot you will need:
@@ -88,8 +88,27 @@ To successfully complete this step of the assembly, make sure your sensor if att
 <P>
 
 ### The 3-channel infrared tracking module  
-
 <P>
+
+You robot is also equipped with a 3-channel infrared tracking module that allow it to optically follow a line on the floor. Line following is one of the ways to implement navigation in a robotic vehicle.
+Its a 5 pin module (Vcc, Gnd, L, C, R) with 3 sets of IR (infrared) Transmitter / Receiver pairs and Detection LED indicators.
+<P>
+
+**How does it work?**
+<P>
+Line tracking sensors work by using the reflection rates of the different colors or materials. Placing a robot over a black line, for example, will allow the sensor to detect a difference in the amount of reflection between the line you are trying to follow and the remaining surface of the floor. The line can either be more or less reflective than the surrounding surface. Its important is that there is a significant difference in the reflection rate so that the sensor can detect it so you can either have a white surface with a black line or a black surface with a white line.  
+
+To detect a line, the sensor emits an infrared beam downward and measures the reflection to determine if the sensor is positioned over the line.  
+
+This behaviour applied to the 3 sensors will allow to track a line and make your robot follow a path.  
+<P>
+
+To connect the 3-channel infrared tracking module to your robot you will need:
+   * 1x 3-channel infrared tracking module
+   * 2x 10 cm M-F jumper cable
+   * 3x 20 cm F-F jumper cable
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/158.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/159.jpg" width="750"></div>
