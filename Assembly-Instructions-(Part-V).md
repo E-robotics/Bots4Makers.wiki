@@ -9,6 +9,11 @@ Your robot is equipped with two different sensors:
 
 ### The HC-SR04 Ultrasonic sensor  
 
+<P>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/HC-SR04.png" width="275"></div>
+<P>
+
 The HC-SR04 is a 4 pin module (Vcc, Trigger, Echo and Ground) and is a simple sensor that can be used in many a applications where you are required to measure distance or sensing objects.  
 The HC-SR04 provides 2cm - 400cm non-contact measurement function with a ranging accuracy that can reach 3mm. The module includes ultrasonic transmitters, receiver and control circuit. 
 
@@ -88,6 +93,9 @@ To successfully complete this step of the assembly, make sure your sensor if att
 <P>
 
 ### The 3-channel infrared tracking module  
+<P>
+
+<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/3-channel_infrared.png" width="275"></div>
 <P>
 
 Your robot is also equipped with a 3-channel infrared tracking module that allows it to optically follow a line on the floor. Line following is one of the ways to implement navigation in a robotic vehicle.
