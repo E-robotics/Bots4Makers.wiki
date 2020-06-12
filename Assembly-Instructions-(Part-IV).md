@@ -190,6 +190,6 @@ If you want to visually verify the connections, you can always do it by checking
 
 
 
-|  [  Go back to part III  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-III))   |  [  Go to part IV  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-V))  |
+|  [  Go back to part III  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-III))   |  [  Go to part V  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-V))  |
 
 
