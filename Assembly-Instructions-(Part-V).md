@@ -127,10 +127,13 @@ Now, grab the three 20 cm F-F jumper cables and place the in the remaining pins 
 If all steps were performed correctly, your robot should look like the one in the following picture.  
 Try to check everything and if you notice any problems, go back and correct them before continuing.  
 <P>
+
+And.. don't worry... The 3-channel infrared tracking module will only be attached to the platform in a later step.
+<P>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/162.jpg" width="750"></div>
 <P>
 
 ## Congratulations!! You've just completed another phase of this project.
 
 
-| [Go back to part IV](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-IV))   |  [Go to part VI...](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-VI))  |
+| [Go back to part IV](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-IV))   |  [Go to part VI](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-VI))  |
