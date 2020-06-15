@@ -1,40 +1,102 @@
 ## Part VII - Final connections
 
+<P>
 
+Your robot is almost finished.  
+At this moment, you need to have your robot and the following parts:  
+  * 3-channel infrared tracking module (as assembled previously)
+  * 2x Spacer M3 10mm
+  * 2x M3 20mm Screws
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/177.jpg" width="750"></div>
+<P>
+
+To know how to assemble the 3-channel infrared tracking module, please watch the following video.
+<P>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/178.png)](https://youtu.be/gtWZOLYWbKA "")
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/179.jpg" width="750"></div>
+With the tracking module assembled, you now need to connect the remaining jumper cables.  
+Facing the bottom of the robot, grab the two rightmost jumper cables. These are the power cables of the tracking module.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/180.jpg" width="750"></div>
+<P>
+
+As in all other 5V powered parts, connect the **GND jumper cable to the -** side of the breadboard and the **Vcc jumper cable to the +** side of the breadboard.  
+The pin designation is written on the board but, for easy assemble, please **NOTICE that the righmost pin (green jumper cable in the picture) is the Vcc and the other one (yellow jumper cable in the picture) is the GND**.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/181.jpg" width="750"></div>
+<P>
+
+After connection, arrange the cables so that they don't interfere with future wheel movement.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/182.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/183.jpg" width="750"></div>
+The next step is to connect the signal jumper cables to the arduino.  
+To do so, take the three remaining cables from the tracking module, pass them through the hole in the bottom platform and then through the hole in the upper platform...
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/184.jpg" width="750"></div>
+<TABLE>
+<TR>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/183.jpg" width="350"></div></TD>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/184.jpg" width="350"></div></TD>
+</TR>
+<TR>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/185.jpg" width="350"></div></TD>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/186.jpg" width="350"></div></TD>
+</TR>
+</TABLE>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/185.jpg" width="750"></div>
-
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/186.jpg" width="750"></div>
+... until you reach to the arduino Nano.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/187.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/188.jpg" width="750"></div>
+The next step is to connect them to the Arduino and you should do it according to the following table:  
+<P>
+
+| Tracking module Pin | Arduino Pin |
+| ----------- | ----------- |
+| L | A4 |
+| C | A5 |
+| R | A6 |
+
+
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/189.jpg" width="750"></div>
+<P>
+
+
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/190.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/191.jpg" width="750"></div>
 
+
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/192.jpg" width="750"></div>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/193.jpg" width="750"></div>
+<P>
+
+The next step is to connect them to the Arduino and you should do it according to the following table:  
+<P>
+
+| Ultrasonic sensor Pin | Arduino Pin |
+| ----------- | ----------- |
+| ECHO | D7 |
+| TRIG | D8 |
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/194.jpg" width="750"></div>
 
