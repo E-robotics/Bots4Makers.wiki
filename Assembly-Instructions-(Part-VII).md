@@ -122,7 +122,7 @@ If you remember, in a previous step, you connected two jumper cables to the 5V a
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/195.jpg" width="750"></div>
 <P>
 
-Pass them through one of the holes in the bottom platform so that they can reach the Breadboard.
+You need to find them and pass them through one of the holes in the bottom platform so that they can reach the Breadboard.
 <P>
 
 <TABLE>
@@ -140,18 +140,34 @@ Make sure you connect the **GND jumper cable to the -** side of the breadboard a
 
 ### Connecting the LED
 
+<P>
+
+The last jumper cable you need to connect is the one connected to the GND pin of the RGB LED.  
+Locate the cable...
+<P>
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/200.jpg" width="750"></div>
+<P>
+
+... pass it through one of the holes in the bottom platform...
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/201.jpg" width="750"></div>
+<P>
+
+... and **connect it to the - side of the breadboard**.
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/202.jpg" width="750"></div>
+<P>
+
+## Well done!! You've successfully completed the assembly of your robot.
+
+Check the following video and compare it to your robot. Try to find any visible differences.
+<P>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/203.png)](https://youtu.be/cuy_s1z94w4 "")
 <P>
-
-## Congratulations!! You've successfully completed the assembly of your robot.
-
-
 
 |  [  Go back to part VI  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-VI))   |   |
 
