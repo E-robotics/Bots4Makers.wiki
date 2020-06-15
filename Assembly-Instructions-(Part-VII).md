@@ -33,6 +33,7 @@ The pin designation is written on the board but, for easy assemble, please **NOT
 <P>
 
 After connection, arrange the cables so that they don't interfere with future wheel movement.  
+**Please write down the colors of the cables connected to the R, C and L pins. You will need it some steps ahead...**
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/182.jpg" width="750"></div>
@@ -68,14 +69,12 @@ The next step is to connect them to the Arduino and you should do it according t
 | L | A4 |
 | C | A5 |
 | R | A6 |
-
-
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/189.jpg" width="750"></div>
 <P>
 
-
+**Please write down the colors of the cables connected to the ECHO and TRIG pins. You will need it in the next steps...**
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/190.jpg" width="750"></div>
