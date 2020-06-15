@@ -2,6 +2,8 @@
 
 <P>
 
+### Connecting the 3-channel infrared tracking module
+
 Your robot is almost finished.  
 At this moment, you need to have your robot and the following parts:  
   * 3-channel infrared tracking module (as assembled previously)
@@ -61,6 +63,9 @@ To do so, take the three remaining cables from the tracking module, pass them th
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/187.jpg" width="750"></div>
 <P>
 
+Remember the colors of the jumper cables connected to the tracking module? This is where you will need to know them...  
+<P>
+
 The next step is to connect them to the Arduino and you should do it according to the following table:  
 <P>
 
@@ -74,21 +79,29 @@ The next step is to connect them to the Arduino and you should do it according t
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/189.jpg" width="750"></div>
 <P>
 
-**Please write down the colors of the cables connected to the ECHO and TRIG pins. You will need it in the next steps...**
+### Connecting the Ultrasonic sensor
+<P>
+
+Please **write down the colors of the cables connected to the ECHO and TRIG pins**.
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/190.jpg" width="750"></div>
+<P>
+
+To continue, grab the two jumper cables that come out of the ultrasonic sensor, that you left unconnected in the previous steps.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/191.jpg" width="750"></div>
+<P>
 
-
+Pass them through the rectangular hole in the top platform...  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/192.jpg" width="750"></div>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/193.jpg" width="750"></div>
 <P>
 
-The next step is to connect them to the Arduino and you should do it according to the following table:  
+... and connect them to the Arduino according to the following table:  
 <P>
 
 | Ultrasonic sensor Pin | Arduino Pin |
