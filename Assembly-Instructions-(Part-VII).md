@@ -55,3 +55,13 @@
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/202.jpg" width="750"></div>
 
 [![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/203.png)](https://youtu.be/cuy_s1z94w4 "")
+<P>
+
+## Congratulations!! You've successfully completed the assembly of your robot.
+
+
+
+|  [  Go back to part VI  ](https://github.com/E-robotics/Bots4Makers/wiki/Assembly-Instructions-(Part-VI))   |   |
+
+
+
