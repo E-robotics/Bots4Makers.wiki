@@ -54,7 +54,8 @@ Insert each one of the cables in the blue motor connector...
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/171.jpg" width="750"></div>
 <P>
 
-Then, repeat the process to the cables of the left motor.
+Then, repeat the process to the cables of the left motor.  
+Notice that the hole in the left side of the platform is just above the LED. The cables need to go through that hole.  
 <P>
 
 <TABLE>
