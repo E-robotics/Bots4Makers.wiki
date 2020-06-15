@@ -115,16 +115,30 @@ Pass them through the rectangular hole in the top platform...
 
 ### Powering the breadboard
 
+At this point, you should have only three disconnected cables in your robot.  
+If you remember, in a previous step, you connected two jumper cables to the 5V and GND pins of the Arduino Nano.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/195.jpg" width="750"></div>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/196.jpg" width="750"></div>
+Pass them through one of the holes in the bottom platform so that they can reach the Breadboard.
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/197.jpg" width="750"></div>
+<TABLE>
+<TR>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/197.jpg" width="350"></div></TD>
+<TD><div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/198.jpg" width="350"></div></TD>
+</TR>
+</TABLE>
+<P>
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/198.jpg" width="750"></div>
+Make sure you connect the **GND jumper cable to the -** side of the breadboard and the **5V jumper cable to the +** side of the breadboard.  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/199.jpg" width="750"></div>
+
+### Connecting the LED
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/200.jpg" width="750"></div>
 
