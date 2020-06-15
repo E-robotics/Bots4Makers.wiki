@@ -1,6 +1,12 @@
 ## Part VI - Joining the platforms
 
+Until now, you have been working on each one of the platforms independently.  
+In the next steps, you will be joining the two platforms creating the final shape of your robot.  
+<P>
 
+To do it, you will need the two assembled platforms plus:  
+   * 2x M3 10mm Screws  
+<P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/163.jpg" width="750"></div>
 
