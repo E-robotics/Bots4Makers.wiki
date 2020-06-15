@@ -111,6 +111,10 @@ Pass them through the rectangular hole in the top platform...
 <P>
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/194.jpg" width="750"></div>
+<P>
+
+### Powering the breadboard
+
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/195.jpg" width="750"></div>
 
