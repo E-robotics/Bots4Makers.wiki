@@ -96,7 +96,7 @@ Then, on the other side of the platform, place the Flat Washer...
 
 <br />
 
-[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/027.png)](https://youtu.be/y2yXAf0bHeg "")
+[![](https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/assembly/027.png)](https://youtu.be/y2yXA0bHeg "")
 
 <P>
 Repeat the same procedure so that you get the 2 spacers attached to the platform.  
